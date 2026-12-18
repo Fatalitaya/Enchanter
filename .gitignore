@@ -1,0 +1,20 @@
+# Unreal Engine generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/*/FileOpenOrder/
+*.sln
+*.slnx
+shadertoolsconfig.json
+.vs/
+.idea/
+*.VC.db
+*.suo
+*.user
+
+# Local credentials
+.env
+*.keystore
+*.p12
+Config/DefaultCrypto.ini
