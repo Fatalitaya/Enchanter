@@ -18,3 +18,7 @@ shadertoolsconfig.json
 *.keystore
 *.p12
 Config/DefaultCrypto.ini
+Config/User*.ini
+.env.*
+!.env.example
+__pycache__/

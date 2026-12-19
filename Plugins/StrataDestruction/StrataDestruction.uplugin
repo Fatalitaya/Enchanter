@@ -1,0 +1,22 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "Strata Destruction",
+  "Description": "Runtime terrain and structural destruction",
+  "Category": "Gameplay",
+  "CanContainContent": true,
+  "IsBetaVersion": true,
+  "Modules": [
+    { "Name": "SDCore", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "SDRuntime", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "SDTerrain", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "SDStructure", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "SDNet", "Type": "Runtime", "LoadingPhase": "Default" },
+    { "Name": "SDPresentation", "Type": "ClientOnly", "LoadingPhase": "Default" },
+    { "Name": "SDEditor", "Type": "Editor", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "Niagara", "Enabled": true, "TargetDenyList": ["Server"] }
+  ]
+}
