@@ -11,6 +11,8 @@ public class EnchanterServerTarget : TargetRules
 		Type = TargetType.Server;
 		bAllowEnginePluginsEnabledByDefault = false;
 		EnablePlugins.Add("EnhancedInput");
+		EnablePlugins.Add("OnlineSubsystemUtils");
+		EnablePlugins.Add("OnlineSubsystemNull");
 		DefaultBuildSettings = BuildSettingsVersion.V8;
 		IncludeOrderVersion = EngineIncludeOrderVersion.Unreal5_9;
 		ExtraModuleNames.Add("Enchanter");

@@ -17,6 +17,7 @@
     { "Name": "SDEditor", "Type": "Editor", "LoadingPhase": "Default" }
   ],
   "Plugins": [
+    { "Name": "GeometryCache", "Enabled": true, "TargetDenyList": ["Server"] },
     { "Name": "Niagara", "Enabled": true, "TargetDenyList": ["Server"] }
   ]
 }
